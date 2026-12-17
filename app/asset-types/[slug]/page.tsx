@@ -25,6 +25,7 @@ export default async function AssetTypePage({ params }: Props) {
   if (!asset) notFound();
 
   const relatedLinks = [
+    ...(asset.relatedAssetTypes?.map((l) => ({ ...l, type: "Related Asset Type" })) ?? []),
     ...(asset.relatedCaseTypes?.map((l) => ({ ...l, type: "Related Case Type" })) ?? []),
     ...(asset.relatedServices?.map((l) => ({ ...l, type: "Related Service" })) ?? []),
     { label: "Valuation Types Guide", href: "/valuation-types", type: "Pillar Guide" },

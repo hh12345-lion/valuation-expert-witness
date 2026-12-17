@@ -3,21 +3,37 @@ import type { DetailPageItem } from "./types";
 export const caseTypes: DetailPageItem[] = [
   {
     slug: "shareholder-disputes-business-valuation",
-    title: "Shareholder Dispute Valuation Expert Witness UK",
+    title: "Shareholder & Partnership Dispute Valuation Expert Witness UK",
     shortTitle: "Shareholder Disputes",
-    metaTitle: "Shareholder Dispute Valuation Expert Witness UK | S994 Fair Value",
+    // Retargeted 2026-12-17 to shareholder and partnership dispute searches. Previously:
+    // title: "Shareholder Dispute Valuation Expert Witness UK",
+    // metaTitle: "Shareholder Dispute Valuation Expert Witness UK | S994 Fair Value",
+    metaTitle: "Shareholder & Partnership Dispute Valuation Expert Witness",
     metaDescription:
       "Business valuation expert witnesses for UK shareholder disputes under Companies Act 2006 s994. Fair value, minority discount, and joint expert meetings.",
     paragraphs: [
-      "Shareholder dispute valuation expert witnesses provide independent opinions on the fair value of shares in unfair prejudice petitions under Companies Act 2006 s994. Courts typically order valuation at fair value, which usually means minority discounts are disapplied and the petitioner's shares are valued as a proportionate share of the whole company.",
+      // Previously: "...Courts typically order valuation at fair value, which usually means minority discounts are disapplied and the petitioner's shares are valued as a proportionate share of the whole company."
+      "Shareholder dispute valuation expert witnesses provide independent opinions on the value of shares in unfair prejudice petitions under Companies Act 2006 s994. Where a buyout is ordered, the court decides the basis of valuation. In quasi-partnership companies the petitioner's shares are often valued as a proportionate share of the whole company without a minority discount; in other cases a discount may be applied, so the expert should show the effect of each basis.",
+      "Partnership and LLP disputes raise similar questions with different rules. On a partner's departure or a dissolution, the partnership or LLP agreement usually sets the basis of value, the valuation date and whether goodwill is paid for; where it is silent, the Partnership Act 1890 applies, including section 42, which can entitle an outgoing partner to a share of post-departure profits or interest at 5% a year. LLP members may also bring unfair prejudice petitions unless all members have agreed in writing to exclude that right.",
       "Business valuation methodology in S994 proceedings requires careful attention to the fair value standard. The valuation expert must address whether a minority discount is appropriate on the specific facts, justify the chosen valuation methodology (maintainable earnings, DCF, or NAV), and prepare for joint expert meetings where both parties' valuation experts seek to narrow areas of disagreement.",
       "In Inspired Education Online Ltd v Crombie [2025] EWHC 1236 (Ch), the judge found that the claimant's valuation expert's evidence was fatally undermined by instructions not consistent with commonly used definitions of market value, a lack of rigour in approach to evidence, and a somewhat partial approach. This is a strong warning to solicitors about the quality of instructions and expert independence required in valuation disputes.",
     ],
     faqs: [
       {
+        question: "What is a shareholder dispute valuation?",
+        answer:
+          "An independent valuation of shares in a private company where shareholders disagree about value, usually in an unfair prejudice petition, a buyout under the articles or a negotiated exit. The key issues are typically the basis of value, the valuation date and whether a minority discount applies.",
+      },
+      {
+        question: "How are businesses valued in partnership disputes?",
+        answer:
+          "Usually on the basis set by the partnership or LLP agreement, which may provide for capital and current accounts only or for a share of the firm's value including goodwill. Where the agreement is silent, the Partnership Act 1890 applies and the basis and date of valuation may themselves be in dispute.",
+      },
+      {
         question: "What is the fair value standard in S994 shareholder disputes?",
         answer:
-          "In unfair prejudice petitions under Companies Act 2006 s994, courts typically order valuation at fair value, which usually means minority discounts are disapplied and the petitioner's shares are valued as a proportionate share of the whole company. The valuation expert must address whether a minority discount is appropriate on the specific facts.",
+          // Previously said courts "typically" disapply minority discounts in all s994 cases.
+          "There is no single statutory definition. Where the court orders a buyout, it decides the basis of valuation to give a fair result. In quasi-partnership companies the shares are often valued pro rata without a minority discount; in other cases a discount may apply. The valuation expert should address the alternatives on the specific facts.",
       },
       {
         question: "What warning did the 2025 SPA case give about valuation expert evidence?",
@@ -35,14 +51,19 @@ export const caseTypes: DetailPageItem[] = [
   },
   {
     slug: "divorce-matrimonial-valuation",
-    title: "Divorce & Matrimonial Valuation Expert Witness UK",
+    title: "Matrimonial Valuation Expert Witness UK: Divorce & Financial Remedy",
     shortTitle: "Divorce & Matrimonial",
-    metaTitle: "Divorce & Matrimonial Valuation Expert Witness UK",
+    // Retargeted 2026-12-17 to "matrimonial valuation". Previously:
+    // title: "Divorce & Matrimonial Valuation Expert Witness UK",
+    // metaTitle: "Divorce & Matrimonial Valuation Expert Witness UK",
+    metaTitle: "Matrimonial Valuation Expert Witness UK | Divorce Valuations",
     metaDescription:
       "Valuation expert witnesses for UK divorce and financial remedy proceedings. Business, property, and multi-asset matrimonial valuation.",
     paragraphs: [
       "Divorce and matrimonial valuation expert witnesses provide independent opinions on the value of matrimonial assets for financial remedy proceedings under the Family Procedure Rules. Complex financial remedy cases frequently require multiple valuation experts: a forensic accountant for business interests and a RICS surveyor for property are the most common combination.",
-      "Courts often direct a single joint expert for each asset class separately. Property in financial remedy proceedings is valued at open market value as at the relevant date, typically the date of the FDR hearing or final hearing. RICS Red Book standards apply and the expert must comply with FPR Part 25.",
+      // Previously said the relevant date is "typically the date of the FDR hearing or final hearing".
+      "Courts often direct a single joint expert for each asset class separately. Property in financial remedy proceedings is valued at open market value, normally as close as practicable to the hearing at which the court will rely on it, and valuations may need updating if the market moves. RICS Red Book standards apply and the expert must comply with FPR Part 25.",
+      "A matrimonial valuation usually starts with the values each party gives in Form E. Where those are disputed or uncertain, the court may give permission for expert evidence under FPR Part 25, which only allows expert evidence that is necessary to resolve the proceedings. The most common subjects are the family home and other property, shares in a family or owner-managed company, partnership interests, and pensions, which are usually addressed by a pension on divorce expert rather than a valuer.",
       "Personal goodwill is a critical issue in matrimonial business valuations. The expert must distinguish between personal goodwill (attached to the individual spouse, not transferable) and business goodwill (transferable to a buyer, has market value). Multi-asset matrimonial cases involving business interests, property, art, and chattels may require three or more valuation experts across different disciplines.",
     ],
     faqs: [
@@ -53,9 +74,19 @@ export const caseTypes: DetailPageItem[] = [
           "In complex financial remedy cases, more than one valuation expert may be needed. A forensic accountant for business interests and a RICS surveyor for property are the most common combination. Courts often direct a single joint expert for each asset class separately.",
       },
       {
+        question: "What is a matrimonial valuation?",
+        answer:
+          "An independent valuation of an asset for divorce or financial remedy proceedings, such as the family home, a business interest or shares, prepared under Part 25 of the Family Procedure Rules. It is usually given by a single joint expert instructed by both parties.",
+      },
+      {
+        question: "How is property valued for divorce?",
+        answer:
+          "By a RICS valuer, usually instructed jointly, at open market value close to the hearing, in a report that complies with FPR Part 25 and the RICS Red Book. Either party can put written questions to the expert to clarify the report.",
+      },
+      {
         question: "What is the matrimonial valuation standard for property?",
         answer:
-          "Property in financial remedy proceedings is valued at open market value as at the relevant date, typically the date of the FDR hearing or final hearing. RICS Red Book standards apply and the expert must comply with FPR Part 25.",
+          "Property in financial remedy proceedings is valued at open market value, normally as close as practicable to the hearing at which the court relies on it. RICS Red Book standards apply and the expert must comply with FPR Part 25.",
       },
     ],
     relatedAssetTypes: [
@@ -266,17 +297,31 @@ export const caseTypes: DetailPageItem[] = [
   },
   {
     slug: "tax-valuation-disputes",
-    title: "Tax Valuation Disputes Expert Witness UK",
+    title: "HMRC Share Valuation & Tax Valuation Disputes Expert Witness UK",
     shortTitle: "Tax Valuation",
-    metaTitle: "Tax Valuation Disputes Expert Witness UK | HMRC SAV",
+    // Retargeted 2026-12-17 to "HMRC share valuation". Previously:
+    // title: "Tax Valuation Disputes Expert Witness UK",
+    // metaTitle: "Tax Valuation Disputes Expert Witness UK | HMRC SAV",
+    metaTitle: "HMRC Share Valuation Disputes | Tax Valuation Expert Witness",
     metaDescription:
       "Valuation expert witnesses for UK tax disputes. IHT, CGT, SDLT, ERS, and HMRC Shares and Assets Valuation challenges.",
     paragraphs: [
       "Tax valuation dispute expert witnesses provide independent opinions on asset values challenged by HMRC across IHT, CGT, SDLT, employment related securities, and corporation tax proceedings. Different assets require different expert disciplines: forensic accountants for business and share valuations; RICS surveyors for property; specialist valuers for art and chattels.",
       "HMRC's Shares and Assets Valuation (SAV) team applies their own valuation methodology, which may produce different results from the taxpayer's expert. SAV typically applies earnings-based or asset-based approaches and challenges assumptions around maintainable earnings, sector multiples, and minority discounts.",
+      "Most HMRC share valuation disputes are settled in negotiation with SAV. Those that are not go to the First-tier Tribunal (Tax Chamber), where expert valuation evidence is tested in the usual way. Disputes about the value of land for inheritance tax go instead to the Upper Tribunal (Lands Chamber). For capital gains tax, taxpayers can ask HMRC to check a valuation before filing using form CG34, which can avoid a later dispute.",
       "Business property relief disputes require valuation of both the business and the property assets within it. SDLT disputes turn on property transaction values, mixed use classification, and multiple dwellings relief. ERS disputes require share values at grant, vesting, and exercise dates.",
     ],
     faqs: [
+      {
+        question: "What happens if HMRC disputes a share valuation?",
+        answer:
+          "HMRC's Shares and Assets Valuation team reviews the valuation and may propose a different figure. Most differences are negotiated; if not, the taxpayer can appeal to the First-tier Tribunal (Tax Chamber), where both sides may rely on expert valuation evidence.",
+      },
+      {
+        question: "Does HMRC accept minority discounts?",
+        answer:
+          "Market value for tax is the value of the actual holding, so HMRC generally accepts that a minority holding is worth less per share than a controlling one. The size of the discount is often the main point in dispute and depends on the holding's size, rights and dividend history.",
+      },
       {
         question: "Which taxes require valuation expert evidence?",
         answer:
@@ -295,6 +340,51 @@ export const caseTypes: DetailPageItem[] = [
     ],
     relatedServices: [
       { label: "Business & Share Valuation", href: "/services#business-share-valuation" },
+    ],
+  },
+  {
+    // Added 2026-12-17 from Search Console queries.
+    slug: "single-joint-expert-valuation",
+    title: "Single Joint Expert Valuation UK",
+    shortTitle: "Single Joint Expert",
+    metaTitle: "Single Joint Expert Valuation UK | CPR 35.7 & FPR 25",
+    metaDescription:
+      "How single joint expert valuations work in UK civil and family proceedings: when the court directs one, joint instructions, fees, written questions and challenging the report.",
+    paragraphs: [
+      "A single joint expert (SJE) is one expert instructed by both parties to give evidence on an issue, instead of each side appointing its own. In valuation disputes an SJE is common where the asset is relatively straightforward or the sums involved do not justify two experts, and it is the usual starting point in financial remedy proceedings.",
+      "In civil proceedings, CPR 35.7 allows the court to direct that evidence on an issue be given by a single joint expert, and CPR 35.8 sets out how the parties instruct them. Unless the court orders otherwise, the instructing parties are jointly and severally liable for the expert's fees. In family proceedings, FPR Part 25 and its Practice Direction make a single joint expert the norm where expert evidence is needed.",
+      "The parties should agree the letter of instruction, including the asset, the basis of value, the valuation date and the documents provided. Where they cannot agree, each may give separate instructions, copied to the other party. The expert must treat both parties even-handedly and should not have private discussions with either.",
+      "Either party can put written questions to the expert to clarify the report, normally within 28 days of receiving it under CPR 35.6. A party who remains dissatisfied may apply for permission to rely on their own expert, but the court will need good reasons, and the request should be made promptly.",
+    ],
+    faqs: [
+      {
+        question: "What is a single joint expert valuation?",
+        answer:
+          "A valuation prepared by one independent expert instructed jointly by both parties, under CPR 35.7 in civil cases or FPR Part 25 in family cases. The expert's duty is to the court, and both parties receive the same report.",
+      },
+      {
+        question: "Who pays for a single joint expert?",
+        answer:
+          "Usually the parties share the fees, as agreed or directed by the court. In civil proceedings, unless the court orders otherwise, the instructing parties are jointly and severally liable for them. The court can later decide who ultimately bears the cost.",
+      },
+      {
+        question: "Can I challenge a single joint expert's valuation?",
+        answer:
+          "Yes. You can put written questions to clarify the report and, if real concerns remain, apply for permission to rely on your own expert. The court considers whether that is reasonable and proportionate in the circumstances.",
+      },
+      {
+        question: "When will the court order a single joint expert?",
+        answer:
+          "Where an issue needs expert evidence but two experts would be disproportionate, or where the asset is not seriously in dispute. In family proceedings it is the usual approach. Where values are genuinely contested and significant, the court may allow each party its own expert.",
+      },
+    ],
+    relatedAssetTypes: [
+      { label: "Business & Share Valuation", href: "/asset-types/business-share-valuation" },
+      { label: "Property & Land", href: "/asset-types/property-land-valuation" },
+    ],
+    relatedServices: [
+      { label: "Business & Share Valuation", href: "/services#business-share-valuation" },
+      { label: "Property & Land Valuation", href: "/services#property-land-valuation" },
     ],
   },
   {

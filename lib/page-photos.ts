@@ -22,6 +22,8 @@ const BY_PATH: Record<string, Photo> = {
   "/asset-types/plant-machinery-valuation": photos.machineShop,
   "/asset-types/art-antiques-chattels": photos.paintedChest,
   "/asset-types/financial-instruments-securities": photos.bankOfEngland,
+  "/asset-types/derivatives-complex-securities": photos.gherkin,
+  "/asset-types/securities-asset-management": photos.londonFromShard,
   "/asset-types/goodwill-intangible-assets": photos.highStreet,
   "/asset-types/specialist-assets": photos.studFarm,
 
@@ -34,6 +36,7 @@ const BY_PATH: Record<string, Photo> = {
   "/case-types/lease-renewal-rent-review": photos.highStreet,
   "/case-types/insurance-valuation-disputes": photos.containerShip,
   "/case-types/tax-valuation-disputes": photos.bankOfEngland,
+  "/case-types/single-joint-expert-valuation": photos.surveyorDrawing,
   "/case-types/international-arbitration-valuation": photos.shardThames,
 
   "/guides/choosing-right-valuation-expert": photos.christiesAuction,

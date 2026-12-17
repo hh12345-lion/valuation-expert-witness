@@ -4,18 +4,45 @@ import CTASection from "@/components/CTASection";
 import HubCard from "@/components/HubCard";
 import JsonLd from "@/components/JsonLd";
 import { NotchPhoto } from "@/components/brand/Brand";
-import { homepageSchema } from "@/lib/schema";
+import { homepageSchema, faqSchema } from "@/lib/schema";
+import FAQAccordion from "@/components/FAQAccordion";
 import { services } from "@/lib/data/services";
 import { assetTypes } from "@/lib/data/asset-types";
 import { createMetadata } from "@/lib/metadata";
 import { photos } from "@/lib/photos";
 
 export const metadata = createMetadata({
-  title: "Valuation Expert Witness UK | Business, Property, IP & All Asset Types",
+  // Changed 2026-12-17 so the homepage leads for "valuation expert witness". Previously:
+  // title: "Valuation Expert Witness UK | Business, Property, IP & All Asset Types",
+  title: "Valuation Expert Witness UK | Independent Expert Valuations",
   description:
     "Find a qualified valuation expert witness in the UK. Business valuation, property valuation, intellectual property, plant and machinery, art, and all asset types for litigation and arbitration. CPR Part 35 compliant.",
   path: "/",
 });
+
+/** Homepage FAQs, aimed at "valuation expert witness" and "expert witness valuation" searches. */
+const homeFaqs = [
+  {
+    question: "What is a valuation expert witness?",
+    answer:
+      "An independent professional who gives opinion evidence on the value of an asset, such as a business, shares, property, intellectual property, machinery or art, to a court, tribunal or arbitral tribunal. Their overriding duty is to the court, not to the party who instructs them.",
+  },
+  {
+    question: "When do you need an expert witness valuation?",
+    answer:
+      "When the value of an asset is in issue and the court or tribunal needs specialist evidence to decide it, for example in shareholder and partnership disputes, divorce, probate, tax appeals, professional negligence, compulsory purchase and commercial arbitration.",
+  },
+  {
+    question: "Who can act as a valuation expert witness?",
+    answer:
+      "It depends on the asset: forensic and chartered accountants usually value businesses and shares, RICS surveyors value property and machinery, and specialist valuers cover art, chattels and niche assets. The expert must also understand and comply with CPR Part 35 or the equivalent rules.",
+  },
+  {
+    question: "Should we use a single joint expert or our own valuation expert?",
+    answer:
+      "A single joint expert is cheaper and common where values are not seriously disputed, and is the norm in family cases. Where values are significant and genuinely contested, each party may seek permission to rely on its own expert.",
+  },
+];
 
 const disciplines = [
   {
@@ -75,6 +102,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={homepageSchema} />
+      <JsonLd data={faqSchema(homeFaqs)} />
 
       <section className="relative overflow-hidden bg-surface">
         <span
@@ -265,6 +293,29 @@ export default function HomePage() {
               </div>
             ))}
           </dl>
+        </div>
+      </section>
+
+      <section className="py-14 md:py-20">
+        <div className="page-container grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <h2 className="font-heading text-2xl font-extrabold text-heading sm:text-3xl">
+              Valuation expert witness: common questions
+            </h2>
+            <p className="mt-5 text-[0.95rem] leading-relaxed text-body">
+              For a fuller explanation of the role, see{" "}
+              <Link
+                href="/what-is-a-valuation-expert-witness"
+                className="font-ui font-bold text-accent underline underline-offset-4 hover:text-primary"
+              >
+                what a valuation expert witness does
+              </Link>
+              .
+            </p>
+          </div>
+          <div className="lg:col-span-8">
+            <FAQAccordion faqs={homeFaqs} />
+          </div>
         </div>
       </section>
 

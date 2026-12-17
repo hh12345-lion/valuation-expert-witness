@@ -39,17 +39,31 @@ export const assetTypes: DetailPageItem[] = [
   },
   {
     slug: "property-land-valuation",
-    title: "Property & Land Valuation Expert Witness UK",
+    title: "Property & Real Estate Valuation Expert Witness UK",
     shortTitle: "Property & Land",
-    metaTitle: "Property & Land Valuation Expert Witness UK | RICS",
+    // Retargeted 2026-12-17 to "property / real estate expert witness". Previously:
+    // title: "Property & Land Valuation Expert Witness UK",
+    // metaTitle: "Property & Land Valuation Expert Witness UK | RICS",
+    metaTitle: "Property & Real Estate Expert Witness UK | RICS Valuers",
     metaDescription:
       "RICS property and land valuation expert witnesses for UK litigation. Residential, commercial, compulsory purchase, lease renewal, and professional negligence.",
     paragraphs: [
       "Property and land valuation expert witnesses are RICS chartered surveyors who provide independent opinions on the value of residential, commercial, industrial, agricultural, and development land for UK courts and tribunals. All property expert evidence must comply with the RICS Red Book (Valuation Global Standards) and CPR Part 35.",
       "Property valuation disputes arise across a wide range of legal contexts: professional negligence claims against surveyors; compulsory purchase compensation before the Upper Tribunal (Lands Chamber); lease renewal rent reviews under the Landlord and Tenant Act 1954; matrimonial proceedings where property is a matrimonial asset; SDLT disputes; and planning appeal valuations.",
+      "Not every real estate dispute is about value. Claims about an estate agent's conduct, commission or marketing advice call for a real estate agent expert witness with experience of agency practice, while disputes about what a property was worth call for a RICS valuer. Some cases need both, and the issues for each should be defined at the outset.",
       "RICS chartered surveyors with MRICS or FRICS status and RICS Registered Valuer designation are the essential qualification for property valuation expert witnesses. For court proceedings, RICS Expert Witness qualification or accreditation through the Academy of Experts adds further credibility.",
     ],
     faqs: [
+      {
+        question: "What does a property expert witness do?",
+        answer:
+          "A property expert witness, usually a RICS chartered surveyor, gives independent opinion evidence to a court or tribunal on the value of land or buildings, rents, or surveying practice. Their duty under CPR Part 35, or Part 25 of the Family Procedure Rules, is to the court rather than the party instructing them.",
+      },
+      {
+        question: "What is a real estate agent expert witness?",
+        answer:
+          "An expert in estate agency practice who gives evidence on the conduct of an agent, such as marketing advice, the handling of offers or entitlement to commission. Where the dispute also turns on what the property was worth, a RICS valuer is usually instructed as well.",
+      },
       {
         question:
           "What credentials should a property valuation expert witness hold?",
@@ -118,6 +132,16 @@ export const assetTypes: DetailPageItem[] = [
     ],
     faqs: [
       {
+        question: "Who are plant and equipment valuers?",
+        answer:
+          "Plant and machinery valuers are usually RICS members qualified in machinery and business assets, or experienced industrial auctioneers and appraisers. For court work they also need experience of giving expert evidence under CPR Part 35.",
+      },
+      {
+        question: "What is an equipment appraisal for litigation?",
+        answer:
+          "An independent valuation of machinery, vehicles or equipment on the basis the dispute requires, such as market value in continued use, market value for removal, or forced sale value, at the relevant date. The basis can change the figure significantly, so it should be fixed in the instructions.",
+      },
+      {
         question:
           "What is the difference between market value and depreciated replacement cost for plant?",
         answer:
@@ -182,6 +206,7 @@ export const assetTypes: DetailPageItem[] = [
       "Financial instruments and securities valuation expert witnesses provide independent opinions on the value of derivatives, bonds, structured products, options, and complex financial instruments for investment management disputes, ISDA close-out valuation proceedings, fair value accounting disputes, and fraud proceedings.",
       "Complex financial instruments are valued using market-standard pricing models: Black-Scholes for options, DCF for bonds and structured products, and mark-to-market for exchange-traded instruments. The expert must identify the appropriate model, justify the inputs used, and address any uncertainty or range in the valuation.",
       "CFA (Chartered Financial Analyst) is the primary credential for financial instrument valuation experts, combined with specific experience in the instrument type at issue. FCA-regulated background or specialist derivatives and structured finance experience is important for credibility with courts and opposing experts.",
+      "Financial markets expert witness work divides into two broad areas. Derivatives and complex securities disputes turn on pricing models, close-out valuations and hedging; securities, equity and asset management disputes turn on market prices, investment mandates and what a portfolio or offering should have achieved. Each has its own page below, setting out the issues and the expertise each needs.",
     ],
     faqs: [
       {
@@ -199,6 +224,106 @@ export const assetTypes: DetailPageItem[] = [
     relatedCaseTypes: [
       { label: "International Arbitration", href: "/case-types/international-arbitration-valuation" },
       { label: "Tax Valuation Disputes", href: "/case-types/tax-valuation-disputes" },
+    ],
+    relatedAssetTypes: [
+      { label: "Derivatives & Complex Securities", href: "/asset-types/derivatives-complex-securities" },
+      { label: "Securities & Asset Management", href: "/asset-types/securities-asset-management" },
+    ],
+    relatedServices: [
+      { label: "Financial Instruments & Securities", href: "/services#financial-instruments-securities" },
+    ],
+  },
+  {
+    // Added 2026-12-17 from Search Console queries.
+    slug: "derivatives-complex-securities",
+    title: "Derivatives & Complex Securities Expert Witness UK",
+    shortTitle: "Derivatives & Complex Securities",
+    metaTitle: "Derivatives Expert Witness UK | Complex Securities Valuation",
+    metaDescription:
+      "Derivatives and complex securities expert witnesses for UK litigation and arbitration: ISDA close-out valuations, swaps, options, structured products and pricing models.",
+    paragraphs: [
+      "A derivatives expert witness gives independent opinion evidence on the value, pricing and market practice of derivatives and complex securities: interest rate and currency swaps, options, credit derivatives, structured notes, convertible instruments and other products whose value is derived from a model rather than read from a screen.",
+      "Disputes commonly concern close-out amounts after an event of default or termination under an ISDA Master Agreement, alleged mis-selling or mis-pricing of hedging products, valuation of structured products held by investors, margin and collateral calls, and fair value measurement of level 3 instruments in accounts. Under the 2002 ISDA Master Agreement the Close-out Amount is determined using commercially reasonable procedures to produce a commercially reasonable result; the 1992 form uses Market Quotation or Loss, and the expert must apply the definition in the agreement that governs the trades.",
+      "The core of the expert's work is the pricing model and its inputs: the yield curves, volatility surfaces, credit spreads and correlations used, the date and time at which they are taken, and whether bid, offer or mid prices apply. Where data is thin, the expert explains the range of reasonable values and how sensitive the result is to each input.",
+      "Suitable experts usually combine a quantitative background with trading, structuring, risk management or valuation control experience in the relevant product. The right discipline depends on the issue: a pricing dispute calls for a quantitative valuation expert, while a mis-selling claim may also need evidence on market practice at the time of sale.",
+    ],
+    faqs: [
+      {
+        question: "What does a derivatives expert witness do?",
+        answer:
+          "They give independent opinion evidence on the value and pricing of derivatives, the market practice at the relevant time and, where relevant, the loss caused by a termination, mis-pricing or breach. Their duty under CPR Part 35, or the equivalent arbitral rules, is to the court or tribunal.",
+      },
+      {
+        question: "How is an ISDA close-out amount valued?",
+        answer:
+          "By applying the measure in the governing ISDA Master Agreement. Under the 2002 form, the determining party must use commercially reasonable procedures to produce a commercially reasonable result, which may draw on quotations, market data or internal models. Under the 1992 form, Market Quotation or Loss applies as elected. The expert tests whether the figure meets that standard.",
+      },
+      {
+        question: "What is a complex securities valuation?",
+        answer:
+          "A valuation of an instrument whose price cannot be observed directly in an active market, such as a structured note, convertible bond or illiquid credit instrument. It relies on a model and judgemental inputs, so the expert must justify each choice and show the range of reasonable values.",
+      },
+      {
+        question: "When is a derivatives expert needed alongside a forensic accountant?",
+        answer:
+          "Often in hedging and mis-selling claims: the derivatives expert values the instruments and addresses market practice, and the forensic accountant quantifies the consequential loss to the business. The issues for each expert should be agreed early to avoid overlap.",
+      },
+    ],
+    relatedCaseTypes: [
+      { label: "International Arbitration", href: "/case-types/international-arbitration-valuation" },
+      { label: "Professional Negligence", href: "/case-types/professional-negligence-valuation" },
+    ],
+    relatedAssetTypes: [
+      { label: "Financial Instruments & Securities", href: "/asset-types/financial-instruments-securities" },
+      { label: "Securities & Asset Management", href: "/asset-types/securities-asset-management" },
+    ],
+    relatedServices: [
+      { label: "Financial Instruments & Securities", href: "/services#financial-instruments-securities" },
+    ],
+  },
+  {
+    // Added 2026-12-17 from Search Console queries.
+    slug: "securities-asset-management",
+    title: "Securities, Equity & Asset Management Expert Witness UK",
+    shortTitle: "Securities & Asset Management",
+    metaTitle: "Securities & Asset Management Expert Witness UK",
+    metaDescription:
+      "Securities, equity, capital markets and asset management expert witnesses for UK disputes: prospectus and IPO claims, investment mandate breaches and portfolio loss.",
+    paragraphs: [
+      "Securities and asset management expert witnesses give independent evidence on the value of listed and unlisted securities, the conduct of capital markets transactions and the management of investment portfolios. They are instructed in claims by investors, in disputes between managers and clients, and in regulatory and insolvency proceedings.",
+      "Securities and capital markets disputes include claims under section 90 of the Financial Services and Markets Act 2000 for untrue or misleading statements in a prospectus, including on an IPO, and under section 90A and Schedule 10A for misleading published information by listed issuers. The expert evidence usually addresses what the share price would have been had the truth been disclosed, using event studies and market analysis, and how any loss should be measured.",
+      "Asset management disputes typically concern alleged breaches of an investment mandate, unsuitable investments or negligent management. The expert compares the actual portfolio with a counterfactual portfolio that complied with the mandate or followed a suitable strategy, so the loss depends on how that counterfactual is constructed, the benchmark chosen and the period measured.",
+      "Equity expert witness work also covers the valuation of large or restricted shareholdings, block trades and shares where the market price may not reflect value, for example because of thin trading or market disruption. Suitable experts usually have experience in equity research, capital markets, investment management or market analysis relevant to the issue.",
+    ],
+    faqs: [
+      {
+        question: "What does an asset management expert witness do?",
+        answer:
+          "They give independent evidence on whether an investment manager acted within its mandate and in line with market practice, and on the loss, usually by comparing the actual portfolio with what a compliant or suitable portfolio would have returned over the same period.",
+      },
+      {
+        question: "What expert evidence is used in IPO and prospectus claims?",
+        answer:
+          "Claims under section 90 of the Financial Services and Markets Act 2000 usually need evidence on the price the shares would have traded at had the prospectus been accurate. Experts use event studies, comparable company analysis and market data to separate the effect of the misstatement from other market movements.",
+      },
+      {
+        question: "What is a securities expert witness?",
+        answer:
+          "An expert who gives opinion evidence on the value, pricing or trading of shares, bonds and other securities, or on capital markets practice, for court or arbitration proceedings. Their overriding duty is to the court, not the instructing party.",
+      },
+      {
+        question: "Is a listed share price always the value?",
+        answer:
+          "Usually it is strong evidence of market value, but not always conclusive. Thin trading, a large or restricted holding, market disruption or undisclosed information can mean the quoted price does not reflect the value being measured, and the expert must explain why.",
+      },
+    ],
+    relatedCaseTypes: [
+      { label: "Professional Negligence", href: "/case-types/professional-negligence-valuation" },
+      { label: "International Arbitration", href: "/case-types/international-arbitration-valuation" },
+    ],
+    relatedAssetTypes: [
+      { label: "Financial Instruments & Securities", href: "/asset-types/financial-instruments-securities" },
+      { label: "Derivatives & Complex Securities", href: "/asset-types/derivatives-complex-securities" },
     ],
     relatedServices: [
       { label: "Financial Instruments & Securities", href: "/services#financial-instruments-securities" },
@@ -251,6 +376,16 @@ export const assetTypes: DetailPageItem[] = [
       "Cryptocurrency valuation requires both a digital assets specialist (to establish the holdings and their authenticity) and a financial expert (to apply appropriate valuation methodology: exchange rate at relevant date, liquidity discount for large positions, and volatility adjustment). The combination of digital forensics and valuation expertise is unique to this asset class.",
     ],
     faqs: [
+      {
+        question: "What is an asset valuation expert witness?",
+        answer:
+          "An independent expert who gives opinion evidence on the value of a particular asset, such as a business, property, machinery, art, intellectual property or a specialist asset, for a court, tribunal or arbitration. The right discipline depends on the asset: forensic accountants value businesses, RICS surveyors value property, and specialist valuers cover assets such as livestock, vehicles, wine or digital assets.",
+      },
+      {
+        question: "What counts as a specialist asset valuation?",
+        answer:
+          "A valuation of an asset outside the mainstream categories, where few valuers have the market knowledge needed, for example livestock and crops, classic vehicles, wine and spirits, or cryptocurrency. The expert must show both market expertise and an understanding of the duties of an expert witness.",
+      },
       {
         question:
           "What specialist assets most commonly require valuation expert witnesses?",
